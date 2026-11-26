@@ -1,1 +1,1 @@
-Collect, search and visualise log data with ELK (Elasticsearch 8.19.25, Logstash 8.19.25, Kibana 8.19.25).
+Collect, search and visualise log data with ELK (Elasticsearch 8.19.26, Logstash 8.19.26, Kibana 8.19.26).
